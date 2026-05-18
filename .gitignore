@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+.venv*/
+.pytest_cache/
+**/__pycache__/
+browser-stealth-testkit.config.json
+vendor/cloakbrowser-tests/js/node_modules/
+vendor/cloakbrowser-tests/js/dist/

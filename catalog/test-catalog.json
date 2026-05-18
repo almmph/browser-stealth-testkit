@@ -1,0 +1,842 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-backend-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_backend.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_backend.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-build-args-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_build_args.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_build_args.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-cloakserve-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_cloakserve.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_cloakserve.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-config-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_config.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_config.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-extension-loading-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_extension_loading.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_extension_loading.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-extract-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_extract.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_extract.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-geoip-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_geoip.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_geoip.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-human-visual-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "tests/test_human_visual.py",
+      "suite": "visual",
+      "vendoredPath": "tests/test_human_visual.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-humanize-unit-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "tests/test_humanize_unit.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_humanize_unit.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-lambda-security-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "tests/test_lambda_security.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_lambda_security.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-launch-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "tests/test_launch.py",
+      "suite": "integration",
+      "vendoredPath": "tests/test_launch.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-launch-context-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_launch_context.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_launch_context.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-persistent-context-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_persistent_context.py",
+      "suite": "integration",
+      "vendoredPath": "tests/test_persistent_context.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-proxy-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "tests/test_proxy.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_proxy.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-stealth-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "tests/test_stealth.py",
+      "suite": "live",
+      "vendoredPath": "tests/test_stealth.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-stealth-reproduction-110-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "tests/test_stealth_reproduction_110.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_stealth_reproduction_110.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-stealth-unit-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "tests/test_stealth_unit.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_stealth_unit.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "tests-test-update-py",
+      "kind": "test",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "tests/test_update.py",
+      "suite": "unit",
+      "vendoredPath": "tests/test_update.py"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "node",
+      "id": "tests-test-human-visual-mjs",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "tests/test_human_visual.mjs",
+      "suite": "visual",
+      "vendoredPath": "tests/test_human_visual.mjs"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "node",
+      "id": "tests-test-humanize-unit-mjs",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "tests/test_humanize_unit.mjs",
+      "suite": "unit",
+      "vendoredPath": "tests/test_humanize_unit.mjs"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-config-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "js/tests/config.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/config.test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-extension-loading-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "js/tests/extension-loading.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/extension-loading.test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-geoip-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "js/tests/geoip.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/geoip.test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-humanize-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "js/tests/humanize.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/humanize.test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-launch-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "js/tests/launch.test.ts",
+      "suite": "integration",
+      "vendoredPath": "js/tests/launch.test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-proxy-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "js/tests/proxy.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/proxy.test.ts"
+    },
+    {
+      "adapters": [
+        "puppeteer-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-puppeteer-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": false,
+      "slowGated": false,
+      "sourcePath": "js/tests/puppeteer.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/puppeteer.test.ts"
+    },
+    {
+      "adapters": [
+        "puppeteer-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-stealth-puppeteer-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "js/tests/stealth.puppeteer.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/stealth.puppeteer.test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-stealth-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "js/tests/stealth.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/stealth.test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "vitest",
+      "id": "js-tests-update-test-ts",
+      "kind": "test",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "js/tests/update.test.ts",
+      "suite": "unit",
+      "vendoredPath": "js/tests/update.test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "examples-basic-py",
+      "kind": "example",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "examples/basic.py",
+      "suite": "unit",
+      "vendoredPath": "examples/basic.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "examples-fingerprint-scan-test-py",
+      "kind": "example",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "examples/fingerprint_scan_test.py",
+      "suite": "live",
+      "vendoredPath": "examples/fingerprint_scan_test.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "examples-persistent-context-py",
+      "kind": "example",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "examples/persistent_context.py",
+      "suite": "integration",
+      "vendoredPath": "examples/persistent_context.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "examples-recaptcha-score-py",
+      "kind": "example",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "examples/recaptcha_score.py",
+      "suite": "live",
+      "vendoredPath": "examples/recaptcha_score.py"
+    },
+    {
+      "adapters": [
+        "playwright-python"
+      ],
+      "framework": "pytest",
+      "id": "examples-stealth-test-py",
+      "kind": "example",
+      "language": "python",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "examples/stealth_test.py",
+      "suite": "live",
+      "vendoredPath": "examples/stealth_test.py"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "example",
+      "id": "js-examples-basic-playwright-ts",
+      "kind": "example",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "js/examples/basic-playwright.ts",
+      "suite": "unit",
+      "vendoredPath": "js/examples/basic-playwright.ts"
+    },
+    {
+      "adapters": [
+        "puppeteer-js"
+      ],
+      "framework": "example",
+      "id": "js-examples-basic-puppeteer-ts",
+      "kind": "example",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "js/examples/basic-puppeteer.ts",
+      "suite": "unit",
+      "vendoredPath": "js/examples/basic-puppeteer.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "example",
+      "id": "js-examples-persistent-context-ts",
+      "kind": "example",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "js/examples/persistent-context.ts",
+      "suite": "integration",
+      "vendoredPath": "js/examples/persistent-context.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "example",
+      "id": "js-examples-stagehand-ts",
+      "kind": "example",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "js/examples/stagehand.ts",
+      "suite": "unit",
+      "vendoredPath": "js/examples/stagehand.ts"
+    },
+    {
+      "adapters": [
+        "playwright-js"
+      ],
+      "framework": "example",
+      "id": "js-examples-stealth-test-ts",
+      "kind": "example",
+      "language": "javascript",
+      "notes": "",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": false,
+      "sourcePath": "js/examples/stealth-test.ts",
+      "suite": "live",
+      "vendoredPath": "js/examples/stealth-test.ts"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-recaptcha-v3",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "reCAPTCHA v3 score must stay above the configured threshold.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-cloudflare-turnstile",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "Cloudflare Turnstile should pass non-interactive checks.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-fingerprintjs",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "FingerprintJS demo should serve data and not block as bot traffic.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-browserscan",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "BrowserScan bot detection should report normal checks.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-sannysoft",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "bot.sannysoft.com should show no failed fingerprint rows.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-incolumitas",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "bot.incolumitas.com should have no unexpected failures.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-deviceandbrowserinfo",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "deviceandbrowserinfo.com should report isBot=false.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-navigator-webdriver",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "navigator.webdriver must be false or absent.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-cdp-detection",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "CDP automation artifacts must not leak into the page.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    },
+    {
+      "adapters": [
+        "playwright-python",
+        "playwright-js",
+        "puppeteer-js",
+        "cdp"
+      ],
+      "framework": "documentation",
+      "id": "readme-probe-tls-fingerprint",
+      "kind": "doc-probe",
+      "language": "markdown",
+      "notes": "TLS fingerprint should match a real Chrome profile.",
+      "requiresBrowser": true,
+      "requiresNetwork": true,
+      "slowGated": true,
+      "sourcePath": "README.md",
+      "suite": "live",
+      "vendoredPath": "README.md"
+    }
+  ],
+  "upstream": {
+    "commit": "0437a3f1f533b6c883e864b7730be1121da51348",
+    "lastCommit": "2026-05-15T21:18:49+02:00 CloakHQ",
+    "name": "CloakHQ/CloakBrowser",
+    "url": "https://github.com/CloakHQ/CloakBrowser.git"
+  },
+  "vendorRoot": "vendor/cloakbrowser-tests"
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "browser-stealth-testkit"
+version = "0.1.0"
+description = "Reusable browser stealth and human-behavior test kit extracted from CloakBrowser."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  { name = "Local Codex Workspace" }
+]
+dependencies = []
+
+[project.scripts]
+bstk = "bstk.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["bstk"]

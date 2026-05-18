@@ -1,0 +1,13 @@
+{
+  "adapter": "playwright-python",
+  "browser": {
+    "binaryPath": "",
+    "cdpUrl": "",
+    "headless": true,
+    "proxy": ""
+  },
+  "live": {
+    "enabled": false,
+    "recaptchaMinScore": 0.7
+  }
+}
